@@ -99,6 +99,22 @@ BUILTIN_REGISTRY: list[McpRegistryItem] = [
         ],
         tags=["preset", "stdio", "db"],
     ),
+    McpRegistryItem(
+        id="aimlapi",
+        name="AIMLAPI",
+        description=(
+            "AI/ML API 官方托管 MCP 服务：网页搜索与抓取、文档解析、社交媒体与 SEO 数据，"
+            "以及对话、图像、视频、语音、Embedding 等模型。"
+            "将 Authorization 中的占位符替换为 API Key（https://aimlapi.com/app/keys）。"
+            "模型查询与账户检查免费；生成、对话、Embedding 及工具运行按量计费"
+        ),
+        icon="cloud",
+        type=McpServerType.http,
+        url="https://mcp.aimlapi.com/mcp",
+        headers={"Authorization": "Bearer <AIMLAPI_API_KEY>"},
+        env_keys=[],
+        tags=["preset", "http", "remote", "web", "model"],
+    ),
     # ── 空白传输类型模板（从零开始） ──
     McpRegistryItem(
         id="blank-stdio",
