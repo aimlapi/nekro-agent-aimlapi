@@ -92,6 +92,11 @@ export const OPENAI_COMPAT_PROVIDERS: OpenAICompatProvider[] = [
     url: 'https://api.sensenova.cn/compatible-mode/v1',
     label: { 'zh-CN': '商汤日日新', 'en-US': 'SenseTime Rixin' },
   },
+  {
+    id: 'aimlapi',
+    url: 'https://api.aimlapi.com/v1',
+    label: { 'zh-CN': 'AI/ML API', 'en-US': 'AI/ML API' },
+  },
 ]
 
 export const DEFAULT_CC_EXTRA_ENV: EnvPair[] = [
